@@ -1,0 +1,17 @@
+[project]
+name = "zeroad-mesh-rescaler"
+version = "0.1.0"
+description = "Batch-rescale 0 A.D. COLLADA meshes and matching animations through Blender."
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = [
+  "E",
+  "F",
+  "I",
+  "UP",
+]

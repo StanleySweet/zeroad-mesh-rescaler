@@ -1,0 +1,11 @@
+meshes/ecosystem_babies/skeletal/deer_mesh.dae
+animation/ecosystem_babies/quadraped/deer_attack_01.dae
+animation/ecosystem_babies/quadraped/deer_death_01.dae
+animation/ecosystem_babies/quadraped/deer_death_02.dae
+animation/ecosystem_babies/quadraped/deer_idle_01.dae
+animation/ecosystem_babies/quadraped/deer_idle_02.dae
+animation/ecosystem_babies/quadraped/deer_idle_03.dae
+animation/ecosystem_babies/quadraped/deer_idle_04.dae
+animation/ecosystem_babies/quadraped/deer_run_01.dae
+animation/ecosystem_babies/quadraped/deer_walk_01.dae
+animation/ecosystem_babies/quadraped/deer_walk_02.dae
